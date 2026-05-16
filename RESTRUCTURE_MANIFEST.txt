@@ -1,0 +1,45 @@
+# This file documents the required directory structure
+# and can be used to validate the restructuring
+
+# Required structure after restructuring:
+lib/
+├── config/
+├── core/
+├── data/
+│   ├── models/
+│   │   ├── customer_model.dart
+│   │   ├── inventory_model.dart
+│   │   ├── invoice_model.dart
+│   │   ├── repair_model.dart
+│   │   ├── user_model.dart
+│   │   └── .gitkeep
+│   └── repositories/
+│       ├── auth_repository.dart
+│       ├── customer_repository.dart
+│       ├── repair_repository.dart
+│       └── .gitkeep
+├── presentation/
+│   ├── pages/
+│   │   ├── auth/
+│   │   │   ├── .gitkeep
+│   │   │   └── login_screen.dart
+│   │   ├── dashboard/
+│   │   │   ├── .gitkeep
+│   │   │   └── dashboard_screen.dart
+│   │   └── repair/
+│   │       └── .gitkeep
+│   ├── providers/
+│   │   ├── auth_provider.dart  ← MOVED HERE
+│   │   └── .gitkeep
+│   └── widgets/
+│       └── .gitkeep
+├── main.dart
+└── providers/  ← WILL BE EMPTY AFTER MOVE
+
+# Verification checklist:
+- [ ] lib/presentation/providers/ directory exists
+- [ ] lib/presentation/providers/auth_provider.dart exists
+- [ ] lib/presentation/pages/repair/ directory exists
+- [ ] lib/presentation/widgets/ directory exists
+- [ ] lib/providers/auth_provider.dart does NOT exist (was moved)
+- [ ] All other files are preserved
